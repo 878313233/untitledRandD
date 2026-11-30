@@ -2,8 +2,15 @@
 "Navigating Parasociality & Epistemology In The American Education and Corporate Setting"
 Luis Angel Soberanis-Pacheco
 
-with help from FMA6 & SOC8
-As seen from a folk devil subject (self) and moral entrepreneur confederates in Santa Rosa Junior College and Berkeley City College's student work staff.
+Using materials from FMA6 & SOC8 coursework.
+
+Sociology & Psychology Terms:
+Moral Entrepreneur - An individual, group, or organization that campaigns to create, change, or enforce moral rules and social norms based on their own ethical beliefs
+Folk Devil - A sociological term for a person or group portrayed as deviant outsiders and blamed for social problems or crimes, often during a moral panic
+Confederate: A person who knows the true purpose of an experiment and follows the researcher's instructions to manipulate a social situation or test condition. Real participants usually believe the confederate is a fellow naive participant. In general English, it refers to an ally, partner in a plan, or member of a confederacy.
+Subject (Participant): A living individual or test organism from whom researchers collect data, responses, or observations to test a hypothesis or measure outcomes. In deceptive studies, true subjects are typically "naive" (unaware of the manipulation or confederates) until debriefing.
+
+This document is not to document an ongoing experiment, as it more aligns as a participatory observation of already existing phenomena that can occurs without testing variables with confederates or subjects.
 
 
 This book is still a work in progress.
@@ -553,6 +560,12 @@ Chapter Ten: Using The Golem & Pygmalion Effect to Induce Parasocial Epistemolog
 
         - Traditional vs Inverted Pygmalion Effects
         - Traditional vs Inverted Golem Effects
+
+
+
+Using The Golem & Pygmalion EFfect to Feign A Folk Devil's Stalking
+		- 
+
         
 Chapter Eleven: Engineering Epistemic Alibis to Synthesize Secondary  Inductions
 
