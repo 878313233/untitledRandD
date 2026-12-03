@@ -32,7 +32,8 @@ If there are in fact groups that are using this on others as a direct reading fo
 At the same time, if there are in fact groups that are using this on others without having ever read this document, then I did my part in saying "I told you so."
 
 
-.
+Eh, who am I kidding. It's going to be applied anyway if the user finds it advantageous to their purposes.
+
 
 The following below consists of chapters that are followed by elaboration points that will later be extended into larger paragraphs.
 You can also spam the Explain button on VSCode if you don't feel like waiting. It gets kinda boring ngl.
