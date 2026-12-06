@@ -300,7 +300,8 @@ Within the specific semiotic logic of American media and this text, the groups m
 
 1. Upper-Middle-Class White Americans (The "Default Institutional Guardian")
 - Credibility Rank: Tier 1 (Highest Baseline)
-- Framed Motivation: Civic Vigilance & Risk Management. In both Hollywood cinema (psychological thrillers, campus dramas, suburban mysteries) and mainstream news coverage, upper-middle-class White characters are positioned as the universal "default" observer—the rational narrator, the concerned parent, the HR professional, or the campus administrator. Because American media normalizes upper-middle-class White norms as "objective" and "neutral," their monitoring or reporting is rarely seen as biased; institutions treat it as standard self-preservation and safety enforcement.
+- Framed Motivation: Civic Vigilance & Risk Management. In both Hollywood cinema (psychological thrillers, campus dramas, suburban mysteries) and mainstream news coverage, upper-middle-class White characters are positioned as the universal "default" observer—the rational narrator, 
+the concerned parent, the HR professional, or the campus administrator. Because American media normalizes upper-middle-class White norms as "objective" and "neutral," their monitoring or reporting is rarely seen as biased; institutions treat it as standard self-preservation and safety enforcement.
 
 2. Assimilated Asian Americans — Split into Two Sub-Archetypes:
 - 2A. Assimilated Indian / South Asian Americans (The "Executive / Technocratic Leader")
@@ -312,7 +313,8 @@ Within the specific semiotic logic of American media and this text, the groups m
 
 3. Organized Black Americans (The "Institutional Conscience / Equity Advocate")
 - Credibility Rank: Tier 3 (High Moral & Ethical Authority)
-- Framed Motivation: Community Protection & Systemic Harm Prevention. While American media has historically criminalized working-class Black men (a dynamic examined in the sections on clothing and backpacks), modern progressive news media, prestige television, and academic dramas have established a counter-archetype: the articulate activist, DEI leader, or institutional conscience. When operating through organized civil rights or institutional equity frameworks, media and administrators grant them high moral credibility to avoid public relations backlash over ignoring racialized or ethical harm.
+- Framed Motivation: Community Protection & Systemic Harm Prevention. While American media has historically criminalized working-class Black men (a dynamic examined in the sections on clothing and backpacks), modern progressive news media, prestige television, and academic dramas have established a counter-archetype: the articulate activist, 
+DEI leader, or institutional conscience. When operating through organized civil rights or institutional equity frameworks, media and administrators grant them high moral credibility to avoid public relations backlash over ignoring racialized or ethical harm.
 
 4. Unassimilated Immigrants (F-1 / H-1B, Including Visa-Holding Indians & East Asians) & Working-Class Latinos
 - Credibility Rank: Tier 4 (Lowest Institutional Credibility / "The Outsider")
